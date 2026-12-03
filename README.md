@@ -101,4 +101,4 @@ Thank you for giving me the tools, resources, opportunities, support, and inspir
 
 ---
 
-Copyright &copy; 2024-2026 Brittni Watkins. All rights reserved.
+Copyright &copy; 2024-2026 Brittni Watkins.
