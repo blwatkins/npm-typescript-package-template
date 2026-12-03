@@ -21,8 +21,8 @@ The same steps appear in `README.md`, `docs/index.md`, and `.github/copilot-inst
 7. In `README.md` and `docs/index.md`, update the title, description, documentation links, and every badge and link that names `@blwatkins/template` or `npm-typescript-package-template`.
 8. Remove the sample documentation:
    - Delete the contents of `docs/doc/` and `docs/releases/`.
-   - Remove the sample entries from `docs/releases.md`, and update its front matter `description`.
-   - Replace the content of `docs/resources-and-references.md`, and update its front matter `description`.
+   - Remove the sample entries from `docs/releases.md`, and update its front matter `author` and `description`.
+   - Replace the content of `docs/resources-and-references.md`, and update its front matter `author` and `description`.
 9. Update the owners in `.github/CODEOWNERS` and the accounts in `.github/FUNDING.yml`, or remove `FUNDING.yml`.
 10. Update the copyright holder and year in `LICENSE`, every file header, `velocity-copyright-template.txt`, the footer of `README.md`, and `docs/_includes/footer.html`.
 11. Review `.github/copilot-instructions.md`:
@@ -71,7 +71,7 @@ Claude Code skips backticked and fenced content when parsing imports, but a bare
 |---|---|---|---|
 | `codeql.yml` | CodeQL | Push/PR to `main` and `release/**`, manual, monthly schedule | Runs CodeQL security analysis for `actions`, `javascript-typescript`, and `ruby` |
 | `gh-pages-jekyll.yml` | Deploy GitHub Pages with Jekyll | Push to `main`, manual | Builds and deploys the `docs/` directory to GitHub Pages |
-| `package-publish.yml` | npm and GitHub Package Publish | Manual (`workflow_dispatch`) | Runs `npm run validate` (lint, documentation generation, build, and tests), then stages the npm publish (`npm stage publish`) and publishes to GitHub Packages; requires a `release_tag` input chosen from `alpha`, `beta`, `next`, or `latest` and uses `id-token: write` trusted publishing permissions for the npm publish job |
+| `package-publish.yml` | npm and GitHub Package Publish | Manual (`workflow_dispatch`) | Runs `npm run validate` (lint, documentation generation, build, and tests), then publishes to npm and GitHub Packages; requires a `release_tag` input chosen from `alpha`, `beta`, `next`, or `latest` and uses `id-token: write` trusted publishing permissions for the npm publish job |
 | `npm-validate.yml` | npm Validate | Push/PR to `main` and `release/**`, manual | Runs `npm run validate` (lint, documentation generation, build, and tests) across supported Node.js versions |
 
 ## Directory Structure

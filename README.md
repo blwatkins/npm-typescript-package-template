@@ -21,8 +21,8 @@ The same steps appear in `README.md`, `docs/index.md`, and `.github/copilot-inst
 7. In `README.md` and `docs/index.md`, update the title, description, documentation links, and every badge and link that names `@blwatkins/template` or `npm-typescript-package-template`.
 8. Remove the sample documentation:
    - Delete the contents of `docs/doc/` and `docs/releases/`.
-   - Remove the sample entries from `docs/releases.md`, and update its front matter `description`.
-   - Replace the content of `docs/resources-and-references.md`, and update its front matter `description`.
+   - Remove the sample entries from `docs/releases.md`, and update its front matter `author` and `description`.
+   - Replace the content of `docs/resources-and-references.md`, and update its front matter `author` and `description`.
 9. Update the owners in `.github/CODEOWNERS` and the accounts in `.github/FUNDING.yml`, or remove `FUNDING.yml`.
 10. Update the copyright holder and year in `LICENSE`, every file header, `velocity-copyright-template.txt`, the footer of `README.md`, and `docs/_includes/footer.html`.
 11. Review `.github/copilot-instructions.md`:
