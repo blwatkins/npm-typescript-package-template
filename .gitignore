@@ -13,13 +13,13 @@
 node_modules/
 
 # Jekyll
-_site/
 .bundle/
 .jekyll-cache/
 .sass-cache/
+_site/
 vendor/
 
-# Compiling, bundling, testing, and coverage output
+# Generated output
 _compiled/
 _coverage/
 _dist/

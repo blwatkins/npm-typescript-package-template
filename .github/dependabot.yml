@@ -1,6 +1,3 @@
-# Please see the documentation for all configuration options:
-# https://docs.github.com/github/administering-a-repository/configuration-options-for-dependency-updates
-
 version: 2
 updates:
   - package-ecosystem: 'npm'
@@ -18,34 +15,14 @@ updates:
       - 'dependencies'
       - 'npm'
     groups:
-      development-dependencies:
+      npm-dependencies:
         applies-to: 'version-updates'
-        dependency-type: 'development'
-        update-types:
-          - 'major'
-          - 'minor'
-          - 'patch'
-      development-dependencies-security:
+        patterns:
+          - '*'
+      npm-dependencies-security:
         applies-to: 'security-updates'
-        dependency-type: 'development'
-        update-types:
-          - 'major'
-          - 'minor'
-          - 'patch'
-      production-dependencies:
-        applies-to: 'version-updates'
-        dependency-type: 'production'
-        update-types:
-          - 'major'
-          - 'minor'
-          - 'patch'
-      production-dependencies-security:
-        applies-to: 'security-updates'
-        dependency-type: 'production'
-        update-types:
-          - 'major'
-          - 'minor'
-          - 'patch'
+        patterns:
+          - '*'
 
   - package-ecosystem: 'github-actions'
     directory: '/'

@@ -1,5 +1,7 @@
 # npm TypeScript Package Template
 
+## About
+
 A template project for creating a TypeScript package for npm.
 
 ## New Package Steps
@@ -19,8 +21,8 @@ The same steps appear in `README.md`, `docs/index.md`, and `.github/copilot-inst
 7. In `README.md` and `docs/index.md`, update the title, description, documentation links, and every badge and link that names `@blwatkins/template` or `npm-typescript-package-template`.
 8. Remove the sample documentation:
    - Delete the contents of `docs/doc/` and `docs/releases/`.
-   - Remove the sample entries from `docs/releases.md`, and update its front matter `author` and `description`.
-   - Replace the content of `docs/resources-and-references.md`, and update its front matter `author` and `description`.
+   - Remove the sample entries from `docs/releases.md`, and update its front matter `description`.
+   - Replace the content of `docs/resources-and-references.md`, and update its front matter `description`.
 9. Update the owners in `.github/CODEOWNERS` and the accounts in `.github/FUNDING.yml`, or remove `FUNDING.yml`.
 10. Update the copyright holder and year in `LICENSE`, every file header, `velocity-copyright-template.txt`, the footer of `README.md`, and `docs/_includes/footer.html`.
 11. Review `.github/copilot-instructions.md`:
@@ -39,7 +41,7 @@ The same steps appear in `README.md`, `docs/index.md`, and `.github/copilot-inst
 The source code of this project is licensed under the [MIT License](https://opensource.org/license/mit).
 The full text of the license is included with the project source code.
 
-## Project Links and Status Badges
+## Repo Status Badges
 
 ### [npm](https://www.npmjs.com/package/@blwatkins/template)
 
@@ -90,13 +92,13 @@ The full text of the license is included with the project source code.
 
 - [Resources and References](https://blwatkins.github.io/npm-typescript-package-template/resources-and-references.html)
 
-## Thank Yous
+## Thank You
 
 A huge thank you to all the open source contributors who have made this project possible by creating and maintaining the libraries and tools used in this project, and to the open source community for fostering collaboration and innovation.
 
 A special thank you to all the educators, mentors, and content creators who have shared their knowledge and expertise in the fields of algorithmic art, web development, and computer science.
 Thank you for giving me the tools, resources, opportunities, support, and inspiration to learn and grow as a developer.
 
-----
+---
 
 Copyright &copy; 2024-2026 Brittni Watkins. All rights reserved.
