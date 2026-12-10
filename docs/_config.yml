@@ -53,7 +53,6 @@ minima:
       icon_pack: 'brands'
       url: 'https://ko-fi.com/brittniwatkins'
   nav_pages:
-    - 'index.md'
     - 'releases.md'
 
 title: 'npm TypeScript Package Template'
